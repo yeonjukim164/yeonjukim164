@@ -15,12 +15,16 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
+[![Tech Blog Badge](http://img.shields.io/badge/-Tech%20blog-black?style=flat-square&logo=github&link=https://juyeon22.tistory.com/)](https://juyeon22.tistory.com/) [![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=www.linkedin.com/in/yeonju-kim-215b09206)](www.linkedin.com/in/yeonju-kim-215b09206) [![Gmail Badge](https://img.shields.io/badge/Gmail-d14836?style=flat-square&logo=Gmail&logoColor=white&link=mailto:playingkim0916@gmail.com)](mailto:playingkim0916@gmail.com)
+
+
+
+
 DevOps Enginner
-- Java, Python,
+- I'm DevOps Enginner who knows how to use Java, SpringBoot, IaC Tools, Python and is interested.
 
-
-  [![Tech Blog Badge](http://img.shields.io/badge/-Tech%20blog-black?style=flat-square&logo=github&link=https://juyeon22.tistory.com/)](https://juyeon22.tistory.com/)
-	
-  [![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=www.linkedin.com/in/yeonju-kim-215b09206)](www.linkedin.com/in/yeonju-kim-215b09206)
-
-  [![Gmail Badge](https://img.shields.io/badge/Gmail-d14836?style=flat-square&logo=Gmail&logoColor=white&link=mailto:playingkim0916@gmail.com)](mailto:playingkim0916@gmail.com)
+Interest
+- Kotlin
+- FastAPI
+- Terraform
+- golang
